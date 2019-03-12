@@ -1,23 +1,17 @@
-  # Welcome to the Toggle Active Layer plugin homepage!
+<img src="https://github.com/lmotta/toggleactivelayer_plugin/blob/qgis3/toggleactivelayer.png" width="80" height="80"/>
+<img src="https://github.com/lmotta/toggleactivelayer_plugin/blob/qgis3/doc/ibama.svg" hspace="200"/>
 
-Map Swipe plugin was developed by Luiz Motta from [IBAMA](https://www.ibama.gov.br/)![mask overview](https://www.ibama.gov.br/images/Logo_Ibama_2018_site_77x76.png)(Brazilian Institute of Environment and Renewable Natural Resources).
+# Toggle Active Layer Plugin  
 
-That tool is designed for toggle visibility of active layer, or group, above others layers.
+***Toggle Active Layer*** is a tool to change a visibility of a layer or a group by holding a left button of mouse.  
 
-**Steps for use the plugin.** 
-* Run the plugin
+## Steps: ##  
 
+* **Define a layer or a group for Toggle Active Layer Tool :**  
+Select a layer or a group and active the tool.  
+\* If it's a group, it needs to be visible.  
+![alt-text-1](https://github.com/lmotta/toggleactivelayer_plugin/blob/qgis3/doc/select_layer.png "Select a layer")  
 
-
-
-![run plugin](https://drive.google.com/uc?id=18alEZqDRUgPFMYVLIA95Smv4KlL9PF0L)
-
-![message plugin](https://drive.google.com/uc?id=1vB7A4LCAudy-Ut8eUoZQkGdjx4uO20VZ)
-
-* Press and hold the left mouse button to change the visibility, if you release, return to previous visibility
-
-
-
-
-![hold](https://drive.google.com/uc?id=1mre_DFKFC8rVG6q7Dui9YeKahkFdkamH)
-![release](https://drive.google.com/uc?id=1qbXUOy22fVhWMvgTT8NwsAjtOnaBNBoT)
+* **Active the tool :**  
+Click and hold the left button of mouse, when you release the button, will change the visibility.  
+![alt-text-1](https://github.com/lmotta/toggleactivelayer_plugin/blob/qgis3/doc/toggle.gif "Action")  
